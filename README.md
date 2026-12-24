@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VijaysinghPuwar/R2Dock"><img src="assets/r2dock.png" width="420" alt="R2Dock: Cloudflare R2 desktop client"></a>
+  <a href="https://github.com/VijaysinghPuwar/R2Dock"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/r2dock.png"><img src="assets/r2dock.webp" width="420" alt="R2Dock: Cloudflare R2 desktop client"></picture></a>
   <a href="https://github.com/VijaysinghPuwar/BreachScope"><img src="assets/breachscope.png" width="420" alt="BreachScope: live threat map"></a>
   <a href="https://github.com/VijaysinghPuwar/http-hardening-nmap-nse"><img src="assets/http-hardening.png" width="420" alt="http-hardening-check: HTTP security auditor for Nmap"></a>
-  <a href="https://github.com/VijaysinghPuwar/enterprise-datacenter-network-lab"><img src="assets/dc1.png" width="420" alt="DC1: data center network lab"></a>
-  <a href="https://github.com/VijaysinghPuwar/spoonstill"><img src="assets/spoonstill.png" width="420" alt="spoonstill: pictures and narration to video"></a>
-  <a href="https://recapverse.com"><img src="assets/recapverse.png" width="420" alt="Recap Verse: manga to narrated video"></a>
+  <a href="https://github.com/VijaysinghPuwar/enterprise-datacenter-network-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dc1.png"><img src="assets/dc1.webp" width="420" alt="DC1: data center network lab"></picture></a>
+  <a href="https://github.com/VijaysinghPuwar/spoonstill"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spoonstill.png"><img src="assets/spoonstill.webp" width="420" alt="spoonstill: pictures and narration to video"></picture></a>
+  <a href="https://recapverse.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/recapverse.png"><img src="assets/recapverse.webp" width="420" alt="Recap Verse: manga to narrated video"></picture></a>
 </p>
 
 <p align="center">
@@ -22,5 +22,5 @@
 </p>
 
 <p align="center">
-  <a href="https://vijaysinghpuwar.com">vijaysinghpuwar.com</a> · <a href="https://www.linkedin.com/in/vijaysinghpuwar/">LinkedIn</a> · <a href="mailto:contact@vijaysinghpuwar.com">contact@vijaysinghpuwar.com</a>
+  <a href="https://vijaysinghpuwar.com">vijaysinghpuwar.com</a> · <a href="https://www.linkedin.com/in/vijaysinghpuwar/">LinkedIn</a>
 </p>
